@@ -1,4 +1,4 @@
-# QM412 Time Series: data for Chapter 1
+# QM412 Time Series: data of the course
 
 | File | Content | Frequency | Read in R with | Source |
 |---|---|---|---|---|
@@ -10,6 +10,7 @@
 | `perrin_champagne.xlsx` | The same champagne data, in Excel | 12 | `read_excel()`, package `readxl` | as above |
 | `passengers.csv` | International airline passengers, thousands, Jan 1949 to Dec 1960, column `passengers` | 12 | `read.csv()` | R dataset `AirPassengers` (Box and Jenkins, 1976) |
 | `kernoa.csv` | Homework: monthly sales of Kernoa Gifts, thousands of euros, Jan 2023 to Dec 2025, column `sales` | 12 | `read.csv()` | Invented company, simulated data, inspired by Online Retail II (UCI) |
+| `nile.csv` | Chapter 3: flow of the Nile at Aswan, 100 million cubic metres per year, 1871 to 1970, columns `year` and `flow` | one value per year | `read.csv()` | R dataset `Nile`, from Durbin and Koopman (2001) and Cobb (1978) |
 
 Original addresses of the text files, read with `scan()` in Chapter 1:
 
