@@ -1,0 +1,10 @@
+# QM412 Time Series: data for Chapter 1
+
+| File | Content | Frequency | Read in R with | Source |
+|---|---|---|---|---|
+| `kings.dat` | Age at death of 42 kings of England | one value per king | `scan(..., skip = 3)` | Time Series Data Library (R. J. Hyndman) |
+| `births.dat` | Births in New York City, thousands, Jan 1946 to Dec 1959 | 12 | `scan()` | Time Series Data Library, file `nybirths.dat` |
+| `souvenir.dat` | Sales of a souvenir shop in Australia, Jan 1987 to Dec 1993 | 12 | `scan()` | Time Series Data Library, file `fancy.dat` |
+| `ukgas.csv` | UK gas consumption, 1960 Q1 to 1986 Q4, column `value` | 4 | `read.csv()` | R dataset `UKgas`, copy by V. Arel-Bundock (Rdatasets) |
+| `perrin_champagne.csv` | Champagne sales of Perrin Frères, Jan 1964 to Sep 1972, column `Sales` | 12 | `read.csv()` | Time Series Data Library, citing Makridakis and Wheelwright (1989), copy by J. Brownlee |
+| `perrin_champagne.xlsx` | The same champagne data, in Excel | 12 | `read_excel()`, package `readxl` | as above |
