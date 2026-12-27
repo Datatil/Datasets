@@ -11,6 +11,7 @@
 | `passengers.csv` | International airline passengers, thousands, Jan 1949 to Dec 1960, column `passengers` | 12 | `read.csv()` | R dataset `AirPassengers` (Box and Jenkins, 1976) |
 | `kernoa.csv` | Homework: monthly sales of Kernoa Gifts, thousands of euros, Jan 2023 to Dec 2025, column `sales` | 12 | `read.csv()` | Invented company, simulated data, inspired by Online Retail II (UCI) |
 | `nile.csv` | Chapter 3: flow of the Nile at Aswan, 100 million cubic metres per year, 1871 to 1970, columns `year` and `flow` | one value per year | `read.csv()` | R dataset `Nile`, from Durbin and Koopman (2001) and Cobb (1978) |
+| `a10.csv` | Chapter 4: what the Australian government pays each month for diabetes medicines (class A10), millions of Australian dollars, Jul 1991 to Jun 2008, columns `date` and `value` | 12 | `read.csv()` | Medicare Australia, series `a10`, R package `fpp2` (R. J. Hyndman) |
 | `nottem.csv` | Average temperature in Nottingham, degrees Fahrenheit, Jan 1920 to Dec 1939, column `temperature` | 12 | `read.csv()` | R dataset `nottem`, from Anderson (1976) |
 | `co2_maunaloa.csv` | CO2 in the air at Mauna Loa, ppm, Jan 1959 to Dec 1997, column `co2_ppm` | 12 | `read.csv()` | R dataset `co2` (Scripps Institution of Oceanography) |
 | `skirts.dat` | Annual diameter of skirts at the hem, 1866 to 1911 | one value per year | `scan(..., skip = 5)` | Time Series Data Library; Hipel and McLeod (1994) |
