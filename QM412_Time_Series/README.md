@@ -8,3 +8,10 @@
 | `ukgas.csv` | UK gas consumption, 1960 Q1 to 1986 Q4, column `value` | 4 | `read.csv()` | R dataset `UKgas`, copy by V. Arel-Bundock (Rdatasets) |
 | `perrin_champagne.csv` | Champagne sales of Perrin Frères, Jan 1964 to Sep 1972, column `Sales` | 12 | `read.csv()` | Time Series Data Library, citing Makridakis and Wheelwright (1989), copy by J. Brownlee |
 | `perrin_champagne.xlsx` | The same champagne data, in Excel | 12 | `read_excel()`, package `readxl` | as above |
+| `passengers.csv` | International airline passengers, thousands, Jan 1949 to Dec 1960, column `passengers` | 12 | `read.csv()` | R dataset `AirPassengers` (Box and Jenkins, 1976) |
+
+Original addresses of the text files, read with `scan()` in Chapter 1:
+
+- kings: <https://robjhyndman.com/tsdldata/misc/kings.dat>
+- births: <https://robjhyndman.com/tsdldata/data/nybirths.dat>
+- souvenir: <https://robjhyndman.com/tsdldata/data/fancy.dat>
