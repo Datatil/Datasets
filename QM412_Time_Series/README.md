@@ -9,6 +9,7 @@
 | `perrin_champagne.csv` | Champagne sales of Perrin Frères, Jan 1964 to Sep 1972, column `Sales` | 12 | `read.csv()` | Time Series Data Library, citing Makridakis and Wheelwright (1989), copy by J. Brownlee |
 | `perrin_champagne.xlsx` | The same champagne data, in Excel | 12 | `read_excel()`, package `readxl` | as above |
 | `passengers.csv` | International airline passengers, thousands, Jan 1949 to Dec 1960, column `passengers` | 12 | `read.csv()` | R dataset `AirPassengers` (Box and Jenkins, 1976) |
+| `kernoa.csv` | Homework: monthly sales of Kernoa Gifts, thousands of euros, Jan 2023 to Dec 2025, column `sales` | 12 | `read.csv()` | Invented company, simulated data, inspired by Online Retail II (UCI) |
 
 Original addresses of the text files, read with `scan()` in Chapter 1:
 
